@@ -27,6 +27,7 @@ Sou analista de redes e infraestrutura com atuação em ambientes corporativos c
 
 | Projeto | Evidência técnica |
 | --- | --- |
+| [Zabbix Lab v1.0](https://github.com/mrsoaresrocha/zabbix-lab) | Laboratório de observabilidade reconstruído: Zabbix 7.4, PostgreSQL, Docker Compose, Agent 2, runbook e validação automatizada. |
 | [AWS DevOps Platform](https://github.com/mrsoaresrocha/dvn-workshop-julho) | Laboratório de workshop (fork): VPC, Terraform, EKS, OIDC, CI/CD e GitOps; decisões arquiteturais documentadas em ADRs. |
 | [Arquitetura serverless RAG](https://github.com/mrsoaresrocha/Mapeamento-de-Arquitetura-Serverless-RAG-Retrieval-Augmented-Generation-para-Documentos-Heterog-neos) | Proposta de ingestão e recuperação de documentos com S3, Lambda, Textract e Bedrock Knowledge Bases. |
 | [Assistente Delivery com Bedrock](https://github.com/mrsoaresrocha/AssistenteDeliveryBedrock) | Orquestração serverless com Step Functions, integração com IA generativa e fluxo de tratamento de falhas. |
