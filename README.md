@@ -1,5 +1,5 @@
 <h1 align="center">Marcelo Rocha Soares</h1>
-<p align="center"><strong>Network & Infrastructure Analyst | Cloud • DevOps • Observability</strong></p>
+<p align="center"><strong>Network & Infrastructure Analyst | Cisco • Fortinet • SD-WAN • Observability</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/marcelo-infra-devops/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Marcelo%20Rocha-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <img alt="Fortinet FCA" src="https://img.shields.io/badge/Fortinet-FCA-EE3124?style=flat-square">
@@ -9,9 +9,9 @@
 
 ## Sobre mim
 
-Sou analista de redes e infraestrutura com atuação em ambientes corporativos críticos, sustentação N2/N3, diagnóstico de incidentes e disponibilidade de serviços. Minha experiência em redes é a base para evoluir em infraestrutura cloud, automação, segurança e observabilidade.
+Sou analista de redes e infraestrutura com atuação em ambientes corporativos críticos, sustentação N2/N3, diagnóstico de incidentes e disponibilidade de serviços. Atuo também com observabilidade e práticas de SRE: monitoramento com Zabbix e Grafana, dashboards, análise e ajuste de alertas, automação de rotinas com Python e Bash. Amplio essa experiência com estudos e laboratórios de infraestrutura cloud, segurança e DevOps.
 
-Tenho interesse em oportunidades de **Network Engineer, Analista de Redes/Infraestrutura, Cloud Operations e Cloud Infrastructure**, com evolução contínua em DevOps e SRE.
+**Aberto a oportunidades Pleno/Sênior:** Redes e Infraestrutura, Network Security, Observabilidade/SRE e Cloud Operations. Remoto no Brasil ou híbrido em Porto Alegre/RS.
 
 ## Competências técnicas
 
@@ -20,7 +20,8 @@ Tenho interesse em oportunidades de **Network Engineer, Analista de Redes/Infrae
 | Cisco, Fortinet, LAN/WAN, SD-WAN, Meraki | AWS, EC2, ECR, S3, EKS, IAM |
 | BGP, OSPF, VLAN, ACL, QoS, HSRP | Terraform, Docker, Kubernetes, Argo CD |
 | VPN IPsec/SSL, troubleshooting e análise de desempenho | Git, GitHub Actions, Bash, Python |
-| Monitoramento, análise de latência, perda e disponibilidade | GitOps, observabilidade e arquitetura serverless |
+| Zabbix, Grafana, monitoramento, análise de latência, perda e disponibilidade | GitOps, observabilidade de aplicações e arquitetura serverless |
+| Automação de rotinas com Python e Bash; gestão de incidentes | Infraestrutura como código e automação de redes |
 
 ## Projetos selecionados
 
@@ -54,6 +55,6 @@ Infraestrutura como código, automação de redes, Cloud Security, observabilida
 <details>
 <summary>English summary</summary>
 
-Network & Infrastructure Analyst with experience in corporate network operations, Cisco, Fortinet, SD-WAN, routing, VPNs and incident troubleshooting. Developing practical skills in AWS infrastructure, Terraform, Docker, Kubernetes, GitOps and observability through hands-on labs. Interested in network engineering, infrastructure and cloud operations opportunities.
+Network & Infrastructure Analyst with experience in corporate network operations, Cisco, Fortinet, SD-WAN, routing, VPNs and incident troubleshooting, as well as monitoring with Zabbix and Grafana and operational automation with Python and Bash. Developing practical skills in AWS infrastructure, Terraform, Docker, Kubernetes, GitOps and observability through hands-on labs. Interested in network engineering, infrastructure and cloud operations opportunities.
 
 </details>
